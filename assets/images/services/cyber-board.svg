@@ -1,0 +1,62 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 600' width='900' height='600'>
+<defs><linearGradient id='hd' x1='0' x2='1'><stop offset='0' stop-color='#0b1b3f'/><stop offset='1' stop-color='#1a3a9c'/></linearGradient></defs>
+<rect width='900' height='600' fill='#f4f7ff'/>
+<rect x='0' y='0' width='900' height='96' fill='url(#hd)'/>
+<rect x='32' y='30' width='10' height='36' rx='2' fill='#ff7a1a'/>
+<text x='56' y='62' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='34' font-weight='800' letter-spacing='1.5' fill='#fff'>CYBER SERVICES</text>
+<text x='868' y='46' text-anchor='end' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='600' fill='#ffb37a'>Bytebit · Kitisuru</text>
+<text x='868' y='68' text-anchor='end' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='13' fill='#c9d4f2'>This N That Business Arcade</text>
+<rect x='34' y='118' width='268' height='330' rx='14' fill='#fff' stroke='#e3e9f8'/>
+<rect x='34' y='118' width='268' height='46' rx='14' fill='#2457ff'/><rect x='34' y='148' width='268' height='16' fill='#2457ff'/>
+<text x='52' y='147' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='16' font-weight='700' fill='#fff'>eCitizen &amp; Government</text>
+<circle cx='62' cy='189' r='10' fill='#2457ff' opacity='.12'/><path d='M57 189 l3.5 3.5 l6.5 -7' fill='none' stroke='#2457ff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='80' y='194' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Good conduct certificate</text>
+<circle cx='62' cy='233' r='10' fill='#2457ff' opacity='.12'/><path d='M57 233 l3.5 3.5 l6.5 -7' fill='none' stroke='#2457ff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='80' y='238' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>e-Passport application</text>
+<circle cx='62' cy='277' r='10' fill='#2457ff' opacity='.12'/><path d='M57 277 l3.5 3.5 l6.5 -7' fill='none' stroke='#2457ff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='80' y='282' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Business registration</text>
+<circle cx='62' cy='321' r='10' fill='#2457ff' opacity='.12'/><path d='M57 321 l3.5 3.5 l6.5 -7' fill='none' stroke='#2457ff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='80' y='326' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Driving licence renewal</text>
+<circle cx='62' cy='365' r='10' fill='#2457ff' opacity='.12'/><path d='M57 365 l3.5 3.5 l6.5 -7' fill='none' stroke='#2457ff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='80' y='370' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>KUCCPS &amp; HELB</text>
+<circle cx='62' cy='409' r='10' fill='#2457ff' opacity='.12'/><path d='M57 409 l3.5 3.5 l6.5 -7' fill='none' stroke='#2457ff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='80' y='414' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>SHA &amp; NSSF services</text>
+<rect x='316' y='118' width='268' height='330' rx='14' fill='#fff' stroke='#e3e9f8'/>
+<rect x='316' y='118' width='268' height='46' rx='14' fill='#0ea5a4'/><rect x='316' y='148' width='268' height='16' fill='#0ea5a4'/>
+<text x='334' y='147' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='16' font-weight='700' fill='#fff'>KRA iTax &amp; NTSA</text>
+<circle cx='344' cy='189' r='10' fill='#0ea5a4' opacity='.12'/><path d='M339 189 l3.5 3.5 l6.5 -7' fill='none' stroke='#0ea5a4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='362' y='194' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>KRA PIN registration</text>
+<circle cx='344' cy='233' r='10' fill='#0ea5a4' opacity='.12'/><path d='M339 233 l3.5 3.5 l6.5 -7' fill='none' stroke='#0ea5a4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='362' y='238' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Income tax returns</text>
+<circle cx='344' cy='277' r='10' fill='#0ea5a4' opacity='.12'/><path d='M339 277 l3.5 3.5 l6.5 -7' fill='none' stroke='#0ea5a4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='362' y='282' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Tax compliance certificate</text>
+<circle cx='344' cy='321' r='10' fill='#0ea5a4' opacity='.12'/><path d='M339 321 l3.5 3.5 l6.5 -7' fill='none' stroke='#0ea5a4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='362' y='326' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>NTSA TIMS &amp; logbook</text>
+<circle cx='344' cy='365' r='10' fill='#0ea5a4' opacity='.12'/><path d='M339 365 l3.5 3.5 l6.5 -7' fill='none' stroke='#0ea5a4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='362' y='370' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Smart DL application</text>
+<circle cx='344' cy='409' r='10' fill='#0ea5a4' opacity='.12'/><path d='M339 409 l3.5 3.5 l6.5 -7' fill='none' stroke='#0ea5a4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='362' y='414' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Motor vehicle search</text>
+<rect x='598' y='118' width='268' height='330' rx='14' fill='#fff' stroke='#e3e9f8'/>
+<rect x='598' y='118' width='268' height='46' rx='14' fill='#7c3aed'/><rect x='598' y='148' width='268' height='16' fill='#7c3aed'/>
+<text x='616' y='147' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='16' font-weight='700' fill='#fff'>Printing &amp; Documents</text>
+<circle cx='626' cy='189' r='10' fill='#7c3aed' opacity='.12'/><path d='M621 189 l3.5 3.5 l6.5 -7' fill='none' stroke='#7c3aed' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='644' y='194' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>B/W &amp; colour printing</text>
+<circle cx='626' cy='233' r='10' fill='#7c3aed' opacity='.12'/><path d='M621 233 l3.5 3.5 l6.5 -7' fill='none' stroke='#7c3aed' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='644' y='238' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Photocopy &amp; scanning</text>
+<circle cx='626' cy='277' r='10' fill='#7c3aed' opacity='.12'/><path d='M621 277 l3.5 3.5 l6.5 -7' fill='none' stroke='#7c3aed' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='644' y='282' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Lamination &amp; binding</text>
+<circle cx='626' cy='321' r='10' fill='#7c3aed' opacity='.12'/><path d='M621 321 l3.5 3.5 l6.5 -7' fill='none' stroke='#7c3aed' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='644' y='326' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>CV writing &amp; typing</text>
+<circle cx='626' cy='365' r='10' fill='#7c3aed' opacity='.12'/><path d='M621 365 l3.5 3.5 l6.5 -7' fill='none' stroke='#7c3aed' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='644' y='370' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Passport photos</text>
+<circle cx='626' cy='409' r='10' fill='#7c3aed' opacity='.12'/><path d='M621 409 l3.5 3.5 l6.5 -7' fill='none' stroke='#7c3aed' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='644' y='414' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='500' fill='#0b1b3f'>Email &amp; online forms</text>
+<text x='34' y='476' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='14' font-weight='700' fill='#e8650a' letter-spacing='.5'>OTHER SERVICES</text>
+<rect x='34' y='490' width='131' height='32' rx='16' fill='#fff' stroke='#dbe4fb'/><text x='99' y='511' text-anchor='middle' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='13.5' font-weight='600' fill='#1a3a9c'>CRB clearance</text>
+<rect x='172.6' y='490' width='155' height='32' rx='16' fill='#fff' stroke='#dbe4fb'/><text x='250' y='511' text-anchor='middle' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='13.5' font-weight='600' fill='#1a3a9c'>TSC applications</text>
+<rect x='335.79999999999995' y='490' width='122' height='32' rx='16' fill='#fff' stroke='#dbe4fb'/><text x='397' y='511' text-anchor='middle' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='13.5' font-weight='600' fill='#1a3a9c'>IFMIS &amp; AGPO</text>
+<rect x='466.19999999999993' y='490' width='90' height='32' rx='16' fill='#fff' stroke='#dbe4fb'/><text x='511' y='511' text-anchor='middle' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='13.5' font-weight='600' fill='#1a3a9c'>Payslips</text>
+<rect x='563.8' y='490' width='147' height='32' rx='16' fill='#fff' stroke='#dbe4fb'/><text x='637' y='511' text-anchor='middle' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='13.5' font-weight='600' fill='#1a3a9c'>Scanning to PDF</text>
+<rect x='718.8' y='490' width='131' height='32' rx='16' fill='#fff' stroke='#dbe4fb'/><text x='784' y='511' text-anchor='middle' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='13.5' font-weight='600' fill='#1a3a9c'>Computer help</text>
+<rect x='0' y='560' width='900' height='40' fill='#ff7a1a'/><text x='450.0' y='586' text-anchor='middle' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='16' font-weight='800' letter-spacing='1' fill='#fff'>SIMPLE. FAST. RELIABLE. — WE CONFIRM EVERY REQUEST ON WHATSAPP</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 600' width='900' height='600'>
+<defs><linearGradient id='hd' x1='0' x2='1'><stop offset='0' stop-color='#0b1b3f'/><stop offset='1' stop-color='#1a3a9c'/></linearGradient></defs>
+<rect width='900' height='600' fill='#f4f7ff'/><rect width='900' height='100' fill='url(#hd)'/>
+<rect x='40' y='30' width='10' height='40' rx='2' fill='#16a34a'/>
+<text x='66' y='62' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='30' font-weight='800' letter-spacing='1' fill='#fff'>ADDITIONAL DIGITAL SERVICES</text>
+<text x='860' y='58' text-anchor='end' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='600' fill='#ffb37a'>Bytebit · Kitisuru</text>
+<rect x='40' y='124' width='820' height='400' rx='16' fill='#fff' stroke='#e3e9f8'/>
+<rect x='40' y='124' width='820' height='6' rx='3' fill='#16a34a'/>
+<circle cx='108' cy='231.68' r='15' fill='#16a34a' opacity='.12'/><path d='M101 231.68 l5 5 l9 -10' fill='none' stroke='#16a34a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='134' y='238.68' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='22' font-weight='600' fill='#0b1b3f'>Online Application Assistance</text>
+<circle cx='108' cy='295.68' r='15' fill='#16a34a' opacity='.12'/><path d='M101 295.68 l5 5 l9 -10' fill='none' stroke='#16a34a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='134' y='302.68' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='22' font-weight='600' fill='#0b1b3f'>Email Creation Assistance</text>
+<circle cx='108' cy='359.68' r='15' fill='#16a34a' opacity='.12'/><path d='M101 359.68 l5 5 l9 -10' fill='none' stroke='#16a34a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='134' y='366.68' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='22' font-weight='600' fill='#0b1b3f'>Online Registrations</text>
+<circle cx='108' cy='423.68' r='15' fill='#16a34a' opacity='.12'/><path d='M101 423.68 l5 5 l9 -10' fill='none' stroke='#16a34a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='134' y='430.68' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='22' font-weight='600' fill='#0b1b3f'>General Internet &amp; Computer Services</text>
+<rect x='0' y='548' width='900' height='52' fill='#16a34a'/><text x='450.0' y='580' text-anchor='middle' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='17' font-weight='800' letter-spacing='1' fill='#fff'>REQUEST A QUOTE · CONFIRMED ON WHATSAPP</text></svg>

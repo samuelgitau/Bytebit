@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-DOMAIN with your real web address when the site goes live. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://YOUR-DOMAIN/blog/index.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://YOUR-DOMAIN/blog/choose-cctv-camera-home-shop.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://YOUR-DOMAIN/blog/wifi-router-or-extender.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://YOUR-DOMAIN/blog/choosing-power-bank-earbuds.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://YOUR-DOMAIN/blog/kra-ecitizen-services-guide.html</loc><lastmod>2026-12-10</lastmod></url>
+</urlset>

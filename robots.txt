@@ -1,0 +1,6 @@
+# Bytebit Digital Solutions – all pages may be indexed, including by AI search crawlers.
+User-agent: *
+Allow: /
+
+# Replace YOUR-DOMAIN with your real web address when the site goes live.
+Sitemap: https://YOUR-DOMAIN/sitemap.xml

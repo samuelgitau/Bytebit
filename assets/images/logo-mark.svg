@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bytebit">
+  <rect width="64" height="64" rx="15" fill="#2451f5"/>
+  <g fill="#fff" fill-rule="evenodd">
+    <path d="M17 13h14.5a9 9 0 0 1 0 18H17z M25.5 19.5v5h5.5a2.5 2.5 0 0 0 0-5z"/>
+    <path d="M17 29h16.5a10.5 10.5 0 0 1 0 21H17z M25.5 35.5v8h7a4 4 0 0 0 0-8z"/>
+  </g>
+  <circle cx="50" cy="45.5" r="4.5" fill="#ff7a1a"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 600' width='900' height='600'>
+<defs><linearGradient id='hd' x1='0' x2='1'><stop offset='0' stop-color='#0b1b3f'/><stop offset='1' stop-color='#1a3a9c'/></linearGradient></defs>
+<rect width='900' height='600' fill='#f4f7ff'/><rect width='900' height='100' fill='url(#hd)'/>
+<rect x='40' y='30' width='10' height='40' rx='2' fill='#0ea5a4'/>
+<text x='66' y='62' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='30' font-weight='800' letter-spacing='1' fill='#fff'>DOCUMENT SERVICES</text>
+<text x='860' y='58' text-anchor='end' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='15' font-weight='600' fill='#ffb37a'>Bytebit · Kitisuru</text>
+<rect x='40' y='124' width='820' height='400' rx='16' fill='#fff' stroke='#e3e9f8'/>
+<rect x='40' y='124' width='820' height='6' rx='3' fill='#0ea5a4'/>
+<circle cx='88' cy='234.44' r='15' fill='#0ea5a4' opacity='.12'/><path d='M81 234.44 l5 5 l9 -10' fill='none' stroke='#0ea5a4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='114' y='241.44' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='19' font-weight='600' fill='#0b1b3f'>Photocopying</text>
+<circle cx='488' cy='234.44' r='15' fill='#0ea5a4' opacity='.12'/><path d='M481 234.44 l5 5 l9 -10' fill='none' stroke='#0ea5a4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='514' y='241.44' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='19' font-weight='600' fill='#0b1b3f'>Document Scanning</text>
+<circle cx='88' cy='296.44' r='15' fill='#0ea5a4' opacity='.12'/><path d='M81 296.44 l5 5 l9 -10' fill='none' stroke='#0ea5a4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='114' y='303.44' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='19' font-weight='600' fill='#0b1b3f'>Typing &amp; Typesetting</text>
+<circle cx='488' cy='296.44' r='15' fill='#0ea5a4' opacity='.12'/><path d='M481 296.44 l5 5 l9 -10' fill='none' stroke='#0ea5a4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='514' y='303.44' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='19' font-weight='600' fill='#0b1b3f'>CV Writing &amp; Formatting</text>
+<circle cx='88' cy='358.44' r='15' fill='#0ea5a4' opacity='.12'/><path d='M81 358.44 l5 5 l9 -10' fill='none' stroke='#0ea5a4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='114' y='365.44' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='19' font-weight='600' fill='#0b1b3f'>Document Editing</text>
+<circle cx='488' cy='358.44' r='15' fill='#0ea5a4' opacity='.12'/><path d='M481 358.44 l5 5 l9 -10' fill='none' stroke='#0ea5a4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='514' y='365.44' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='19' font-weight='600' fill='#0b1b3f'>PDF Conversion</text>
+<circle cx='88' cy='420.44' r='15' fill='#0ea5a4' opacity='.12'/><path d='M81 420.44 l5 5 l9 -10' fill='none' stroke='#0ea5a4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='114' y='427.44' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='19' font-weight='600' fill='#0b1b3f'>PDF Merging &amp; Splitting</text>
+<rect x='0' y='548' width='900' height='52' fill='#0ea5a4'/><text x='450.0' y='580' text-anchor='middle' font-family='Inter,Segoe UI,Arial,sans-serif' font-size='17' font-weight='800' letter-spacing='1' fill='#fff'>REQUEST A QUOTE · CONFIRMED ON WHATSAPP</text></svg>
